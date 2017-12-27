@@ -11,3 +11,5 @@
   * Output Only providers
     * [Core_ViGEm](Core_ViGEm)  
       (Xbox / Playstation pads)
+    * [Core_vJoyInterfaceWrap](Core_vJoyInterfaceWrap)  
+      (DirectInput emulation)
