@@ -7,7 +7,7 @@ Instead, the core UCR provider for Xbox emulation is [Core_ViGEm](Core_ViGEm)
 Admin Rights
 
 # Installation Procedure
-1. Download and run the latest installer from the [Vjoy Download Page](http://vjoystick.sourceforge.net/site/index.php/download-a-install/download)
+1. Download and run the latest installer from the [vJoy Download Page](http://vjoystick.sourceforge.net/site/index.php/download-a-install/download)
 
 # Post-Install Configuration
 Note that vJoy installs a couple of useful apps, notably the `Configure vJoy` utility which allows you to add and remove virtual sticks as well as change their capabilities (Number of buttons and axes etc).  
