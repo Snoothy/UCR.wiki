@@ -19,4 +19,4 @@ ViGEm - Emulates Xbox pads and Playstation 4 controllers
 Interception - Sends keyboard / mouse
 
 Some providers only rely on things built into everybody's copy of windows (eg DirectInput and XInput) and so the providers should work out-of-the-box, however some providers will require the user to install extra software (eg vJoy) or download files and place them in folders.  
-See the Core Providers section for information on setting up each provider.
+See the [Core Providers](Core-Providers) section for information on setting up each provider.
