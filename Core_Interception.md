@@ -3,7 +3,7 @@ The Interception provider enables keyboard and mouse input and output using the 
 It supports multiple keyboards and mice, and is very "low level", so will fool more things into thinking faked input really is coming from one of your devices. 
 It does also support "blocking" (Stopping things from seeing your input), but this is so low level that it even intercepts CTRL-ALT-DEL, so we need to put some thought into how to enable this in UCR without making it too easy for the user to lock themselves out of their PC.  
 
-# Install Requirements
+# Installation Requirements
 Admin rights  
 Command-line usage  
 Reboot required
