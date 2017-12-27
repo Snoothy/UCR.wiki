@@ -7,14 +7,14 @@ A Provider is a plugin for the back-end of UCR that enables support for a partic
 UCR ships with a number of "Core" providers, but it is envisaged that anyone should be able to write a provider and make it available for use by all.
 
 # Core Providers by functionality
-| I/O Type | Input | Output | Provider Name |
-|:---      |  :--: |  :---: | :---          |
-| Keyboard / Mouse | * | * | [Interception](Core_Interception) |
-| DirectInput (Non-Xbox) Joysticks / Pads | * | | [SharpDX_DirectInput](SharpDX_DirectInput) |
-| DirectInput (Non-Xbox) Joysticks / Pads | | * | [vJoyInterfaceWrap](Core_vJoyInterfaceWrap) |
-| Xbox pads | * | | [SharpDX_XInput](SharpDX_XInput) |
-| Xbox pads / PS pads | | * | [ViGEm](Core_ViGEm) |
-| Tobii Eye Tracker | * | | [Tobii_Interaction](Core_Tobii_Interaction) |
-| Titan One | * | * | [TitanOne](Core_TitanOne) |
+| I/O Type | Input | Output | Provider Name | Setup Required |
+|:---      |  :--: |  :---: | :---          |    :---:       |
+| Keyboard / Mouse | * | * | [Interception](Core_Interception) | * |
+| DirectInput (Non-Xbox) Joysticks / Pads | * | | [SharpDX_DirectInput](SharpDX_DirectInput) | |
+| DirectInput (Non-Xbox) Joysticks / Pads | | * | [vJoyInterfaceWrap](Core_vJoyInterfaceWrap) | * |
+| Xbox pads | * | | [SharpDX_XInput](SharpDX_XInput) | |
+| Xbox pads / PS pads | | * | [ViGEm](Core_ViGEm) | * |
+| Tobii Eye Tracker | * | | [Tobii_Interaction](Core_Tobii_Interaction) | * |
+| Titan One | * | * | [TitanOne](Core_TitanOne) | * |
 
 (Input = Read from physical device, Output = Send fake input)
