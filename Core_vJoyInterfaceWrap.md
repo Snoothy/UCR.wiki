@@ -11,4 +11,10 @@ Admin Rights
 
 # Post-Install Configuration
 Note that vJoy installs a couple of useful apps, notably the `Configure vJoy` utility which allows you to add and remove virtual sticks as well as change their capabilities (Number of buttons and axes etc).  
-UCR is currently unable to configure vJoy, so you must do it manually using this utility.
+UCR is currently unable to configure vJoy, so you must do it manually using this utility.  
+
+# What is Supported
+Set state of all 8 axes, 128 buttons, 4 POVs for all 8 vJoy sticks.  
+
+# What is Not Supported
+Force Feedback
