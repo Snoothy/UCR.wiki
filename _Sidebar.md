@@ -3,6 +3,7 @@
 * [Providers](Core-Providers)
   * Input & Output providers
     * [Interception](Core_Interception)  
+    * [Titan_One](Core_TitanOne)
   * Input Only providers
     * [SharpDX_XInput](SharpDX_XInput)  
     * [SharpDX_DirectInput](SharpDX_DirectInput)  
