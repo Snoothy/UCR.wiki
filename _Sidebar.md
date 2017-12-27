@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Installation and Setup](Installation and Setup)
+* [Installation and Setup](Installation-and-Setup)
 * [Providers](Core-Providers)
   * Input & Output providers
     * [Interception](Core_Interception)  
