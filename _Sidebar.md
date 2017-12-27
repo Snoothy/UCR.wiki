@@ -8,7 +8,7 @@
       (Xbox pads)
     * [SharpDX_DirectInput](SharpDX_DirectInput)  
       (Non-Xbox joysticks / pads / wheels)
-    * [Tobii](Core_Tobii_Interaction)  
+    * [Tobii_Interaction](Core_Tobii_Interaction)  
       (Tobii Eye Tracker)
   * Output Only providers
     * [ViGEm](Core_ViGEm)  
