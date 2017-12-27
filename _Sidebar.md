@@ -1,9 +1,13 @@
 * [Home](Home)
 * [Providers](Core-Providers)
   * Input & Output providers
-    * [Core_Interception](Core_Interception) (Keyboard / Mouse)
+    * [Core_Interception](Core_Interception)  
+      (Keyboard / Mouse)
   * Input Only providers
-    * [SharpDX_XInput](SharpDX_XInput) (Xbox pads)
-    * [SharpDX_DirectInput](SharpDX_DirectInput) (Regular joysticks)
+    * [SharpDX_XInput](SharpDX_XInput)  
+      (Xbox pads)
+    * [SharpDX_DirectInput](SharpDX_DirectInput)  
+      (Non-Xbox joysticks / pads / wheels)
   * Output Only providers
-    * [Core_ViGEm](Core_ViGEm) (Virtual Xbox / Playstation)
+    * [Core_ViGEm](Core_ViGEm)  
+      (Xbox / Playstation pads)
