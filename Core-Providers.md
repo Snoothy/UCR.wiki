@@ -16,5 +16,7 @@ UCR ships with a number of "Core" providers, but it is envisaged that anyone sho
 | Xbox pads / PS pads | | * | [ViGEm](Core_ViGEm) | * |
 | Tobii Eye Tracker | * | | [Tobii_Interaction](Core_Tobii_Interaction) | * |
 | Titan One | * | * | [TitanOne](Core_TitanOne) | * |
+| (Test Builds) 3Dconnexion SpaceMouse | * |  | SpaceMouse |  |
+| (Test Builds) MIDI devices | * | * | Midi | |
 
 (Input = Read from physical device, Output = Send fake input)
