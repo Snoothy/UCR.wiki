@@ -3,6 +3,7 @@ Enables support for [Tobii Eye Trackers](https://tobiigaming.com/products/) usin
 This device allows tracking of eye and head positions via proprietary hardware.
 
 # Installation Requirements
+* [Visual C++ Redistributable for Visual Studio 2012](https://www.microsoft.com/en-us/download/details.aspx?id=30679)
 * The Tobii software must be installed  
 * The device must be plugged in
 
