@@ -7,7 +7,7 @@ Admin Rights
 Command-line usage  
 
 # Installation Procedure
-[Nefarius' instructions](https://github.com/nefarius/ViGEm/wiki/Driver-Installation) are about as clear as it gets, so just follow those. Just launch powershell as he shows and copy and paste in each of the commands.
+Install ViGEm using [the installer](https://github.com/ViGEm/ViGEmBus/releases/latest).  
 
 # Usage notes
 Unlike say, vJoy, where the virtual device(s) are always present and UCR just grabs control of them, with ViGEm, the device(s) are created as required. ViGEm "Plugs in" a new device when you activate a profile with ViGEm as an output.
