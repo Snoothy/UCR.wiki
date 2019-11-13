@@ -13,7 +13,7 @@
 * [Getting Started](Getting-Started)
 * How it works
   * Profiles
-* Advanced Features
+* [Advanced Features](Advanced-features)
   * [Filters](Filters)
   * [Shadow Devices](Shadow-Devices)
   * [Command line arguments](Command-line-arguments)
