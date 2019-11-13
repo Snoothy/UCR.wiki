@@ -1,8 +1,5 @@
-# Installation and setup of UCR
-UCR does not come with an installer, it is a "Portable" app.  
-Simply download a release from the [Releases Page](https://github.com/Snoothy/UCR/releases) and unzip it to a folder of your choice.  
-To run UCR, double-click `UCR.exe`  
-Your settings are contained in `context.xml`, you may wish to make backups of this file.  
+UCR is a portable application and does not come with an installer. Simply download the latest release from the [Releases Page](https://github.com/Snoothy/UCR/releases) and unzip it to a folder of your choice. UCR is run with `UCR.exe` which also accepts [command line parameters](Command-line-arguments) for more advanced control. Your settings are contained in `context.xml` once you have saved your first profile. You can back up this file if desired.
 
-Once you have gotten UCR running, you may well need to install or configure some "Providers".
-These enable support for various forms of input and output. Please see the [Providers](Core-Providers) section for information on setting up each provider.
+UCR provides for support for many different devices, input and output, through "Providers". You should install the additional software for your required providers before making your first profile. Please see the [Providers](Core-Providers) section for information on setting up each provider.
+
+You are ready to create your first profile when all your providers are installed. Go to the [Getting started]() if you need help getting started, otherwise start making your profiles.

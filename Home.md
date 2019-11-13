@@ -1,4 +1,5 @@
-**Warning! UCR is currently in it's very early stages of development.**  
-There **WILL** be bugs, settings files are **NOT** guaranteed to be compatible across versions, it may crash your PC etc.  
+Welcome to the Universal Control Remapper Wiki. Keep in mind that UCR is still in Alpha and under development. You are likely to encounter bugs, settings files are not supported across versions, some features are experimental, etc. 
 
-Please use the menu on the right to navigate the Wiki.
+If this is your first time using UCR go to [Installation and Setup](Installation-and-Setup) for your first time setup or go to [Getting Started](Getting-Started) if you already have all your necessary providers installed.
+
+You can always use the menu on the right to navigate the Wiki.

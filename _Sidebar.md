@@ -1,15 +1,20 @@
 * [Home](Home)
 * [Installation and Setup](Installation-and-Setup)
 * [Core Providers](Core-Providers)
-  * Input & Output providers
-    * [Interception](Core_Interception)  
-    * [Titan_One](Core_TitanOne)
-    * [MIDI](Core_Midi)
-  * Input Only providers
-    * [SharpDX_XInput](SharpDX_XInput)  
-    * [SharpDX_DirectInput](SharpDX_DirectInput)  
-    * [Tobii_Interaction](Core_Tobii_Interaction)  
-    * [SpaceMouse](Core_SpaceMouse)
-  * Output Only providers
-    * [ViGEm](Core_ViGEm)  
-    * [vJoyInterfaceWrap](Core_vJoyInterfaceWrap)  
+  * [Interception](Core_Interception)  
+  * [MIDI](Core_Midi)
+  * [SharpDX_XInput](SharpDX_XInput)  
+  * [SharpDX_DirectInput](SharpDX_DirectInput)  
+  * [SpaceMouse](Core_SpaceMouse)
+  * [Titan_One](Core_TitanOne)
+  * [Tobii_Interaction](Core_Tobii_Interaction) 
+  * [ViGEm](Core_ViGEm)  
+  * [vJoyInterfaceWrap](Core_vJoyInterfaceWrap)  
+* [Getting Started](Getting-Started)
+* How it works
+  * Profiles
+* Advanced Features
+  * [Filters](Filters)
+  * [Shadow Devices](Shadow-Devices)
+  * [Command line arguments](Command-line-arguments)
+* [Troubleshooting](Troubleshooting)
