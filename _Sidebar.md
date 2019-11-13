@@ -11,9 +11,8 @@
   * [ViGEm](Core_ViGEm)  
   * [vJoyInterfaceWrap](Core_vJoyInterfaceWrap)  
 * [Getting Started](Getting-Started)
-* How it works
-  * Profiles
 * [Advanced Features](Advanced-features)
+  * [Nested Profiles](Nested-profiles)
   * [Filters](Filters)
   * [Shadow Devices](Shadow-Devices)
   * [Command line arguments](Command-line-arguments)
