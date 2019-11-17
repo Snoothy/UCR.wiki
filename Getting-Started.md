@@ -48,7 +48,7 @@ You might notice that your input and output is not bound yet. This can be done i
 
 You should now save your progress in the upper left hand corner. This can be done whenever you change something in the configuration. However, your current configuration is not yet active even though you have mapped a button. You need to Activate your profile using the Play button before any output appears.
 
-The input and output buttons acts as previews while your profile is active, so you can see what is currently happening when you press your mapped input. This preview is _only_ active while the profile window is active. Stop your profile again on the Stop button.
+The input and output buttons acts as previews while your profile is active, so you can see what is currently happening when you press your mapped input. This preview is _only_ active while the profile window is active. Stop your profile again on the Stop button. The active profile can be seen in the top menu bar of the dashboard at all times.
 
 You have now successfully mapped a single button from an input to an output! Now you can go ahead and add more mappings for the rest of your controller(s) and just how you see fit. Map one controller to another, map one to many controllers or many controllers to one, you decide. 
 

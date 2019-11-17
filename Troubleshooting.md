@@ -2,6 +2,18 @@ This page contains known problems when working with UCR and possible solutions.
 
 
 
+**I cannot bind my triggers on the controller**
+
+The (analog) triggers on an Xbox controller or Dualshock controllers are analog which means you need to use plugins which use `Axis` as input to map them.
+
+
+
+**How do I bind my Mouse to a Joystick?**
+
+A mouse produces `Delta` values as input and you need to use the delta plugins. More information can be found in the `README`.
+
+
+
 **My profile does not activate successfully**
 
 This is usually caused by missing installation of providers. Make sure that the used input/output devices' providers are installed correctly. See [Installation and Setup](Installation-and-Setup).
