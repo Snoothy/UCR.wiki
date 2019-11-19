@@ -8,6 +8,12 @@ The (analog) triggers on an Xbox controller or Dualshock controllers are analog 
 
 
 
+**My analog trigger does not let go when I release the button**
+
+Analog triggers on the Xbox controller or Dualshock controllers does not rest in the middle of the axis at `0`. You should set your output from `-100` to `100` when using `Button to Axis`.
+
+
+
 **How do I bind my Mouse to a Joystick?**
 
 A mouse produces `Delta` values as input and you need to use the delta plugins. More information can be found in the `README`.
