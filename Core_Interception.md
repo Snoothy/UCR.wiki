@@ -38,7 +38,7 @@ You can enable blocking by changing a configuration file, but before you rush of
 * You are advised to have at least one spare keyboard and/or mouse lying around in case you lock yourself out.
 * If blocking only one of keyboard or mouse, you are advised to know ways of accessing the task manager and killing UCR with only mouse (Right click clock -> Task Manager) or keyboard (Ctrl-Shift-Esc and use Delete to kill process).
 
-To enable blocking in the Interception Provider, make sure there is a file `Settings.xml` in the same folder as `Core_Interception.dll` with the following setting:
+To enable blocking in the Interception Provider, make sure there is a file `Settings.xml` in the `UCR\Providers\Core_Interception` folder with the following setting:
 
 ```
 <?xml version="1.0" encoding="utf-8" ?>
