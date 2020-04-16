@@ -1,5 +1,5 @@
 # About
-Enables emulation of virtual gamepads using Nefarius' Bus Driver from his [ViGEm](https://github.com/nefarius/ViGEm) suite.  
+Enables emulation of virtual gamepads using Nefarius' Bus Driver from his [ViGEm](https://github.com/ViGEm/ViGEmBus) suite.  
 Currently only Xbox360 and DualShock4 are supported, but theoretically it can emulate anything.  
 
 # Installation Requirements
