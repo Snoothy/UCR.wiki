@@ -1,5 +1,5 @@
 * [Home](Home)
-* [FAQ - Frequently Asked Questions](Frequently-Asked-Questions)
+* [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Troubleshooting](Troubleshooting)
 * [Core Providers](Core-Providers)
   * [Interception](Core_Interception)  
