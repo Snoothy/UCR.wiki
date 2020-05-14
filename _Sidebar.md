@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Installation and Setup](Installation-and-Setup)
+* [Troubleshooting](Troubleshooting)
 * [Core Providers](Core-Providers)
   * [Interception](Core_Interception)  
   * [MIDI](Core_Midi)
@@ -16,4 +17,3 @@
   * [Filters](Filters)
   * [Shadow Devices](Shadow-Devices)
   * [Command line arguments](Command-line-arguments)
-* [Troubleshooting](Troubleshooting)
