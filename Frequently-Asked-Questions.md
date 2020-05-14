@@ -14,9 +14,9 @@ You downloaded the source code, not a release from the [Releases Page](https://g
 Xbox360 controllers only have analog inputs for triggers. You will need to use the `Axis To Button` plugin to bind them to a button.
 ### `Button To Axis` plugin does not seem to work for triggers  
 Analog triggers on the Xbox controller or Dualshock controllers does not rest in the middle of the axis at `0`. You should set the `Press` value to `100` and the `Release` value to `-100`  
-### I have read the above, but DualShock4 triggers do not work in my game
+### I have read the above, but DualShock4 triggers still do not work in my game
 DualShock4 controllers have two ways of interpreting a trigger - either as an Axis or as a Button. Some games listen to the Axis version, some games listen to the Button, some games **listen to both**.  
-In the latter case, use two plugins and map the output to **both** the Axis and Button versions of the trigger
+In the latter case, use two plugins (eg a `Button To Axis` **and** a `Button To Button`) to make the input press **both** the Button and Axis versions of the trigger
 
 # Keyboard / Mouse related issues
 ### Why do I not see my Keyboard or Mouse in the list of input devices?
