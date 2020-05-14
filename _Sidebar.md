@@ -1,6 +1,5 @@
 * [Home](Home)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
-* [Troubleshooting](Troubleshooting)
 * [Core Providers](Core-Providers)
   * [Interception](Core_Interception)  
   * [MIDI](Core_Midi)
