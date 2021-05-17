@@ -7,7 +7,9 @@ Instead, the core UCR provider for Xbox emulation is [Core_ViGEm](Core_ViGEm)
 Admin Rights
 
 # Installation Procedure
-1. Download and run the latest installer from the [vJoy Download Page](http://vjoystick.sourceforge.net/site/index.php/download-a-install/download)
+1. Download and run the latest installer from either [Shaul's Sourceforge releases](https://sourceforge.net/projects/vjoystick/) or njz3's fork of the [vJoy Github Releases](https://github.com/njz3/vJoy/releases)  
+
+Note: The original website for vJoy has been compromised at the time of writing (17th May 2021) and has been [maliciously infected with RAT malware in it's download links](https://vjoy.freeforums.net/thread/194/download-page-404), and should NOT be installed from the linked website.
 
 # Post-Install Configuration
 Note that vJoy installs a couple of useful apps, notably the `Configure vJoy` utility which allows you to add and remove virtual sticks as well as change their capabilities (Number of buttons and axes etc).  
